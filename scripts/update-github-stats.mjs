@@ -6,7 +6,7 @@ const username = process.env.GH_USERNAME || "chittivalasa124";
 const token = process.env.GH_TOKEN;
 
 if (!token) {
-  throw new Error("Missing GH_TOKEN. Configure GH_STATS_TOKEN.");
+  throw new Error("Missing GH_TOKEN.");
 }
 
 const query = `
